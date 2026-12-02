@@ -1,0 +1,29 @@
+[
+  {
+    "id": "mammographie",
+    "nom": "Dépistage du cancer du sein",
+    "age_min": 50,
+    "age_max": 74,
+    "sexe": "F",
+    "frequence_mois": 24,
+    "source_url": "https://www.vidal.fr/actualites/30714-nouvelles-modalites-de-depistage-organise-des-cancers.html"
+  },
+  {
+    "id": "col-uterus",
+    "nom": "Dépistage du cancer du col de l'utérus",
+    "age_min": 25,
+    "age_max": 65,
+    "sexe": "F",
+    "frequence_mois": 36,
+    "source_url": "https://www.vidal.fr/actualites/30714-nouvelles-modalites-de-depistage-organise-des-cancers.html"
+  },
+  {
+    "id": "colorectal",
+    "nom": "Dépistage du cancer colorectal",
+    "age_min": 50,
+    "age_max": 74,
+    "sexe": "TOUS",
+    "frequence_mois": 24,
+    "source_url": "https://www.vidal.fr/actualites/30714-nouvelles-modalites-de-depistage-organise-des-cancers.html"
+  }
+]

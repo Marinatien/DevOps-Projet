@@ -1,0 +1,10 @@
+# Maven / Java
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
