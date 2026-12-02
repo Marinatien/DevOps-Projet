@@ -14,8 +14,7 @@ spec:
     spec:
       containers:
         - name: eligibilite
-          # remplace TON_USER_DOCKERHUB par ton identifiant Docker Hub
-          image: TON_USER_DOCKERHUB/eligibilite:1.0
+          image: marinatien/eligibilite:1.0
           ports:
             - containerPort: 8080
           readinessProbe:
