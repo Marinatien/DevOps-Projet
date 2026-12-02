@@ -1,0 +1,26 @@
+# La gateway : un point d'entrée unique qui route selon le chemin de l'URL
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: previentio-gateway
+spec:
+  ingressClassName: nginx
+  rules:
+    - http:
+        paths:
+          # /depistages... -> service eligibilite
+          - path: /depistages
+            pathType: Prefix
+            backend:
+              service:
+                name: eligibilite
+                port:
+                  number: 80
+          # /rappels... -> service rappels
+          - path: /rappels
+            pathType: Prefix
+            backend:
+              service:
+                name: rappels
+                port:
+                  number: 80
