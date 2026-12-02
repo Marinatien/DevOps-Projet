@@ -8,7 +8,7 @@ quels dépistages pour quel profil, avec rappels et recherche de centres.
 | Service | Rôle | Port | État |
 |---|---|---|---|
 | `eligibilite` | donne les dépistages recommandés selon l'âge et le sexe | 8080 | étape 1 |
-| `rappels` | calcule la date du prochain dépistage (appelle `eligibilite`) | 8081 | à faire |
+| `rappels` | calcule la date du prochain dépistage (appelle `eligibilite`) | 8081 | étape 2 |
 | `centres` | recherche de centres de dépistage (données CeGIDD) | - | à faire |
 
 ## Lancer un service en local
