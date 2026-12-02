@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rappels
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rappels
+  template:
+    metadata:
+      labels:
+        app: rappels
+    spec:
+      containers:
+        - name: rappels
+          # remplace marinatien par ton identifiant Docker Hub
+          image: marinatien/rappels:1.0
+          ports:
+            - containerPort: 8081
+          env:
+            # "eligibilite" = nom du Service Kubernetes du premier service (port 80)
+            - name: ELIGIBILITE_URL
+              value: "http://eligibilite"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8081
+            initialDelaySeconds: 15
+            periodSeconds: 5
